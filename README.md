@@ -38,6 +38,9 @@ An e-commerce market basket mining case study utilizing the **Apriori Algorithm 
 
 ## 📈 3. Key Findings & Behavioral Insights
 
+![Market Basket Apriori Association Rules Lift and Confidence chart across 25,728 orders](images/market_basket.png)
+
+
 ### 1. The Strongest Product Linkage (Highest Lift)
 * **Rule:** `[Candles, Room Sprays, Face Masks] ---> [Nail Care, Bath Oils/Bombs]`
 * **Lift:** **4.25** (Customers buying the antecedent set are 4.25x more likely to co-purchase the consequent set compared to baseline probability).
